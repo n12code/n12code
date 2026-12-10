@@ -1,21 +1,36 @@
-## Hey there 👾  
-
-
-I'm Nathan, 19, a student at 42 Lyon in France,  
-preparing a RNCP level 7 Qualification in Database Architecture and Data.
-
-I'm interested in AI, Data, and Backend development.  
-I'm currently researching a 6 month Internship in the fields listed above.
-
-**Interests:** Trading · Sport · Photography   
-
-**Languages:** C · C++ · Python · SQL  
-**Backend:** FastAPI, SQLAlchemy, Alembic  
-**Database:** PostgreSQL  
-**Environment:** Docker, Git, Linux, Makefile  
-
-**Reach me:** www.linkedin.com/in/nathanbodin   
+<img src="assets/header.svg" alt="Nathan Bodin. Bioinformatics and data science, 42 Lyon." width="100%">
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0a0e1a,1d2d44,3a5a6e,8ab4b8,c4a882&height=100&section=footer" />
+  <a href="https://www.linkedin.com/in/nathanbodin/">LinkedIn</a> ·
+  <a href="mailto:nathanbodin006@gmail.com">nathanbodin006@gmail.com</a>
 </p>
+
+### About
+
+Student at 42 Lyon, working on bioinformatics and data science: pipelines for sequencing data, and machine learning on biological data.
+
+What I try to hold my work to:
+
+- **Reproducible from the raw data.** One command reruns everything, with pinned tool versions, recorded random seeds and no file edited by hand.
+- **Code others can pick up.** Readable, tested, and driven by config rather than hard-coded values, so it can be reused on new data without rewriting it.
+- **Skeptical of my own results.** I check the output against cases where I know the answer, and look for what else could explain it: batch effects, data leakage, a lucky split.
+- **The why, written down.** Each choice is documented with its limits, so someone who doesn't code can follow what a result means and what it doesn't.
+- **Existing tools first.** I reuse established tools and only write my own code where nothing fits.
+
+Looking for a **6-month internship in data science or bioinformatics, from January 2027**.
+
+### Projects
+
+<p>
+  <a href="https://github.com/n12code/WGS-QC"><img src="assets/wgs-qc.svg" alt="WGS-QC: quality control pipeline for bacterial whole-genome sequencing data" width="49%"></a>
+  <a href="https://github.com/n12code/maldi-tof-amr"><img src="assets/maldi-tof.svg" alt="MALDI-TOF AMR: predicting antibiotic resistance from mass spectra" width="49%"></a>
+</p>
+
+**Also**
+
+- [**dslr**](https://github.com/n12code/dslr): multi-class logistic regression written from scratch in Python, with data analysis and visualisation (42, with [@0xS4cha](https://github.com/0xS4cha)).
+- [**Tactyx**](https://github.com/n12code/ft_transcendence): statistics web app for Teamfight Tactics, built by a team of 4 that I led.
+
+### Stack
+
+<img src="assets/stack.svg" alt="Stack: fastp, rasusa, Kraken2, Bracken, MultiQC, SKESA, Shovill, QUAST, CheckM2, minimap2, samtools, Snakemake, Bioconda, uv, Docker, pytest, GitHub Actions, polars, pandas, NumPy, scikit-learn, DuckDB, Matplotlib, Streamlit, Python, Bash, SQL, C, C++" width="100%">

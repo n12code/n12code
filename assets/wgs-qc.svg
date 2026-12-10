@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="190" viewBox="0 0 440 190" role="img" aria-label="WGS-QC: quality control pipeline for bacterial whole-genome sequencing data, in progress">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  </style>
+  <rect x="1" y="1" width="438" height="188" rx="12" fill="#fbfaf7" stroke="#e4e1d8" stroke-width="1.5"/>
+  <text x="24" y="40" class="mono" font-size="20" font-weight="700" fill="#1d1d1f">WGS-QC</text>
+  <rect x="330" y="24" width="86" height="22" rx="11" fill="#fdf1dc" stroke="#ecd3a3"/>
+  <text x="373" y="39" class="sans" font-size="11.5" font-weight="600" fill="#9a6a12" text-anchor="middle">in progress</text>
+  <g class="sans" font-size="13" fill="#3d3d42">
+    <text x="24" y="68">Quality control pipeline for bacterial whole-genome</text>
+    <text x="24" y="86">sequencing: 40 K. pneumoniae isolates from ENA, with</text>
+    <text x="24" y="104">pass/warn/fail rules checked against planted failures.</text>
+  </g>
+  <!-- Pipeline stages: fill="#2f9e6b" = done, fill="#fbfaf7" = not done yet -->
+  <line x1="34" y1="128" x2="370" y2="128" stroke="#d9d6cd" stroke-width="2"/>
+  <line x1="34" y1="128" x2="202" y2="128" stroke="#2f9e6b" stroke-width="2"/>
+  <circle cx="34"  cy="128" r="6" fill="#2f9e6b"/>
+  <circle cx="118" cy="128" r="6" fill="#2f9e6b"/>
+  <circle cx="202" cy="128" r="6" fill="#2f9e6b"/>
+  <circle cx="286" cy="128" r="6" fill="#fbfaf7" stroke="#b9b6ad" stroke-width="2"/>
+  <circle cx="370" cy="128" r="6" fill="#fbfaf7" stroke="#b9b6ad" stroke-width="2"/>
+  <g class="mono" font-size="10" fill="#6b6b70" text-anchor="middle">
+    <text x="34"  y="148">download</text>
+    <text x="118" y="148">trim</text>
+    <text x="202" y="148">subsample</text>
+    <text x="286" y="148">assemble</text>
+    <text x="370" y="148">QC rules</text>
+  </g>
+  <text x="24" y="174" class="mono" font-size="11" fill="#8a8a90">Snakemake · Bioconda · Python · uv</text>
+</svg>

@@ -1,4 +1,7 @@
-<img src="assets/header.svg" alt="Nathan Bodin. Bioinformatics and data science, 42 Lyon." width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header.svg" alt="Nathan Bodin. Bioinformatics and data science, 42 Lyon." width="100%">
+</picture>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/nathanbodin/">LinkedIn</a> ·
@@ -22,8 +25,18 @@ Looking for a **6-month internship in data science or bioinformatics, from Janua
 ### Projects
 
 <p>
-  <a href="https://github.com/n12code/WGS-QC"><img src="assets/wgs-qc.svg" alt="WGS-QC: quality control pipeline for bacterial whole-genome sequencing data" width="49%"></a>
-  <a href="https://github.com/n12code/maldi-tof-amr"><img src="assets/maldi-tof.svg" alt="MALDI-TOF AMR: predicting antibiotic resistance from mass spectra" width="49%"></a>
+  <a href="https://github.com/n12code/WGS-QC">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/wgs-qc-dark.svg">
+      <img src="assets/wgs-qc.svg" alt="WGS-QC: quality control pipeline for bacterial whole-genome sequencing data" width="49%">
+    </picture>
+  </a>
+  <a href="https://github.com/n12code/maldi-tof-amr">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/maldi-tof-dark.svg">
+      <img src="assets/maldi-tof.svg" alt="MALDI-TOF AMR: predicting antibiotic resistance from mass spectra" width="49%">
+    </picture>
+  </a>
 </p>
 
 **Also**
@@ -33,4 +46,7 @@ Looking for a **6-month internship in data science or bioinformatics, from Janua
 
 ### Stack
 
-<img src="assets/stack.svg" alt="Stack: fastp, rasusa, Kraken2, Bracken, MultiQC, SKESA, Shovill, QUAST, CheckM2, minimap2, samtools, Snakemake, Bioconda, uv, Docker, pytest, GitHub Actions, polars, pandas, NumPy, scikit-learn, DuckDB, Matplotlib, Streamlit, Python, Bash, SQL, C, C++" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack.svg" alt="Stack: fastp, rasusa, Kraken2, Bracken, MultiQC, SKESA, Shovill, QUAST, CheckM2, minimap2, samtools, Snakemake, Bioconda, uv, Docker, pytest, GitHub Actions, polars, pandas, NumPy, scikit-learn, DuckDB, Matplotlib, Streamlit, Python, Bash, SQL, C, C++" width="100%">
+</picture>
